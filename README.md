@@ -28,6 +28,7 @@ A curated list of funny, weird, pointless, and entertaining websites that you pr
 - [LeoLabs Space Visualization](https://platform.leolabs.space/visualizations/leo): Real-time 3D visualization of satellites and space debris in Earth's orbit
 - [Drawing Garden](https://drawing.garden): Website where you can make music with emojis
 - [Life At](https://lifeat.io): Virtual coworking spaces with ambient sounds and video backgrounds for productivity
+- [Hindsight Wall](https://hindsightwall.com) - Anonymous wall of life advice people leave for their younger selves, with an age-matched quick-pick tool.
 - [Neal.fun](https://neal.fun): Collection of interactive web experiments, games, and educational tools
 - [Tom's Toys](https://toms.toys): Interactive web toys and mini-games for entertainment and creativity
 - [Checkbox Toys](https://checkbox.toys): Satisfying interactive checkboxes and simple web toys for relaxation
